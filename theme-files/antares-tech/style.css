@@ -1,0 +1,13 @@
+/*
+ Theme Name: Antares Tech
+ Theme URI: https://www.antares-tech.com
+ Description: Matches www.antares-tech.com live design. Child of Astra.
+ Author: Antares Tech
+ Template: astra
+ Version: 2.0.0
+*/
+
+/* Load live theme CSS via functions.php. Minimal overrides only. */
+body.antares-body {
+	font-family: 'Poppins', sans-serif;
+}
